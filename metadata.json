@@ -1,0 +1,6 @@
+{
+  "name": "Compact Unmanned Surface Vehicle",
+  "description": "A premium product concept website for a compact, modular catamaran unmanned surface vehicle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
